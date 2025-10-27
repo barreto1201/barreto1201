@@ -22,8 +22,8 @@ Atualmente estou explorando diferentes áreas da computação para descobrir em 
 ---
 
 ## 📊 Estatísticas do GitHub
-![Gabriel's GitHub stats](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=transparent&hide_border=true&title_color=2f81f7&icon_color=2f81f7)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=transparent&hide_border=true&title_color=2f81f7)
+![Gabriel's GitHub stats](https://github-readme-stats.vercel.app/api?username=barreto1201&show_icons=true&theme=transparent&hide_border=true&title_color=2f81f7&icon_color=2f81f7)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=barreto1201&layout=compact&theme=transparent&hide_border=true&title_color=2f81f7)
 
 ---
 
