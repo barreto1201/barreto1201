@@ -38,7 +38,7 @@ Atualmente estou explorando diferentes áreas da computação para descobrir em 
 <a href="https://www.linkedin.com/in/gabriel-barreto12"> 
   <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=LinkedIn&logoColor=white"/> 
 </a> &nbsp;&nbsp;&nbsp;&nbsp; 
-<a href="mailto:gabrielbarretocoutinho@gmail.com> 
+<a href="mailto:gabrielbarretocoutinho@gmail.com"> 
   <img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=Gmail&logoColor=white"/> 
 </a> &nbsp;&nbsp;&nbsp;&nbsp; 
 
