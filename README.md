@@ -43,6 +43,7 @@ Atualmente estou explorando diferentes áreas da computação para descobrir em 
 </a> &nbsp;&nbsp;&nbsp;&nbsp; 
 
 </div>
+
 ---
 
 🧭 *"O aprendizado é um processo contínuo — cada linha de código é uma nova descoberta."*
